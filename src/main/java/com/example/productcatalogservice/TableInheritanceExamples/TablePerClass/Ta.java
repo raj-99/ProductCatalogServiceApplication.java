@@ -1,0 +1,16 @@
+package com.example.productcatalogservice.TableInheritanceExamples.TablePerClass;
+
+import jakarta.persistence.Entity;
+import jakarta.persistence.Id;
+import jakarta.persistence.Inheritance;
+import jakarta.persistence.InheritanceType;
+
+import java.util.UUID;
+
+@Entity(name = "tpc_ta")
+@Inheritance(strategy = InheritanceType.TABLE_PER_CLASS)
+public class Ta {
+    @Id
+    UUID id;
+    String company;
+}
